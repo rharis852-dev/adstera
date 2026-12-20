@@ -1,5 +1,5 @@
 (function () {
-  const cfgUrl = "https://native.041195.xyz/config.json?t=" + Date.now();
+  const cfgUrl = "https://native.041195.xyz/Native.json?t=" + Date.now();
 
   fetch(cfgUrl, { cache: "no-store" })
     .then((r) => (r.ok ? r.json() : null))
