@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "cooldownMinutes": 5,
+  "popunder": {
+    "src": "https://afders.org/1/72014f413a0e2e8da84c66a96a081109"
+  }
+}
